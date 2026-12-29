@@ -29,3 +29,5 @@ CC BY-ND 4.0. You may share this project as-is with attribution. Modifications a
 
 ## Support
 If this project helps you, tips are welcome via the wallet link in the repository About section.
+
+BEP20 (BNB Smart Chain) tip address: `0x35e497781EF1d9e5199F9D2761C9e5569E972FE6`
